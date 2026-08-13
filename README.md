@@ -1,2 +1,2 @@
-# Statistics-for-ML
-"Start your stats journey today"
+# Maths-for-Data-Analysis
+Let's start calculation...
