@@ -1,3 +1,18 @@
+"""
+- We use standard daviation to measure the spread of the data around the mean.
+- It use std to measure how much data is concentrate around the average.
+- After calculating std we measure the co-efficient variance (CV) to know the consistancy of the data.
+- if cv -  
+ 
+            Co-Efficient Variance
+            ----------------------
+
+            0  - 10 = very high consistancy
+            10 - 20 = high consistancy
+            20 - 30 = moderate consistancy
+            30 - 50 = low consistancy
+            50 above = very low consistancy
+"""
 import math
 
 # GETTING AVERAGE
