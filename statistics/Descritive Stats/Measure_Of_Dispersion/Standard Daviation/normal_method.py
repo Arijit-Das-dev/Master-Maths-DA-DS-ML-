@@ -3,7 +3,7 @@
 - It use std to measure how much data is concentrate around the average.
 - After calculating std we measure the co-efficient variance (CV) to know the consistancy of the data.
 - if cv -  
- 
+
             Co-Efficient Variance
             ----------------------
 
@@ -46,10 +46,35 @@ def standard_daviation(data: list) -> float:
 
     variance = summ/N
     std = math.sqrt(variance)
-
     return std
 
+def coefficient_variance(data):
+    import numpy as np
+
+    stddev = np.std(data)
+    cv = stddev*100/np.mean(data)
+
+    print("Data : ", np.sort(data))
+    print("average : ", np.mean(data))
+    print("standard daviation : ", np.std(data))
+    print("Co-efficient variance : ", cv)
+
+    if 0 <= cv <= 10:
+        return "Very high consistancy"
+    
+    elif 10 < cv <= 20:
+        return "High consistancy"
+
+    elif 20 < cv <= 30:
+        return "Mderate consistancy"
+
+    elif 30 < cv <= 50:
+        return "Low consistancy"
+
+    else:
+        return "Very low consistancy"
+    
 sales = [120, 980, 150, 760, 210, 1300, 90, 650, 180, 1100]
 
-std = standard_daviation(data=sales)
-print(std)
+print(standard_daviation(data=sales))
+print(coefficient_variance(data=sales))
